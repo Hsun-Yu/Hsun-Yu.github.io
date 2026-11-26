@@ -1,4 +1,0 @@
-User-agent: *
-Disallow:
-
-Sitemap: https://Hsun-Yu.github.io/sitemap.xml
