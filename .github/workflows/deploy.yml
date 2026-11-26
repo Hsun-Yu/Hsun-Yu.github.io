@@ -23,7 +23,7 @@ jobs:
       - name: Collect site files
         run: |
           mkdir _site
-          cp -r index.html publications assets .nojekyll _site/
+          cp -r index.html publications assets favicon.ico robots.txt sitemap.xml .nojekyll _site/
 
       - name: Deploy to gh-pages
         uses: JamesIves/github-pages-deploy-action@v4
